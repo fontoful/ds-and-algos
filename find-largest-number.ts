@@ -31,7 +31,7 @@ function findLargest2(numbers: number[]): number {
 function findLargest3(numbers: number[]): number {
   let largest = numbers[0]
 
-  for (const number of numbers){
+  for (const number of numbers) {
     if (number > largest) largest = number
   }
 

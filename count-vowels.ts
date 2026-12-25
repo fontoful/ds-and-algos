@@ -58,3 +58,6 @@ console.log(countVowels2("hello"))      // 2
 console.log(countVowels2("TypeScript")) // 2
 console.log(countVowels2("rhythm"))    // 0
 console.log(countVowels2(""))           // 0
+
+console.log('---------')
+
